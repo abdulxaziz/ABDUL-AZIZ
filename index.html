@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAF-IAST University | Shaping Tomorrow's Leaders</title>
+    <meta
+      name="description"
+      content="PAF-IAST University - A premier institution in Pakistan offering world-class education."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
+    ></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <a href="#" class="logo">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 3L1 9L12 15L21 10.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z"
+          />
+        </svg>
+        PAF-IAST <span>Haripur</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#faculty">Faculty</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="flex">
+        <div class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+          🌙
+        </div>
+        <div class="hamburger" id="hamburger" style="margin-left: 15px">☰</div>
+      </div>
+    </nav>
+
+    <section id="hero" class="hero">
+      <canvas id="particleCanvas" class="hero-bg-anim"></canvas>
+      <div class="hero-content">
+        <h1>Pak-Austria Fachhochschule University</h1>
+        <p>Shaping Tomorrow's Leaders Today</p>
+        <div class="hero-btns">
+          <a href="#programs" class="btn btn-primary">Our Programs</a>
+          <a href="#contact" class="btn btn-outline">Admissions Open</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">About PAF-IAST</h2>
+          <p style="max-width: 700px; margin: 0 auto; color: var(--text-dark)">
+            The Pak-Austria Fachhochschule: Institute of Applied Sciences and
+            Technology (PAF IAST) is unique in its concept, approach, and
+            methodology. The project concept stems from the slogan
+            <b>“Skilling Pakistan”</b> and envisages creating highly credible
+            technical education infrastructure both at tertiary and hi-tech
+            industry levels.
+          </p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card glass">
+            <span class="stat-number" data-target="1500">0</span>
+            <p>Students</p>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-target="150">0</span>
+            <p>Faculty Members</p>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-target="20">0</span>
+            <p>Programs</p>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-target="2018">0</span>
+            <p>Year Established</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs" style="background: rgba(0, 0, 0, 0.02)">
+      <div class="container">
+        <h2 class="section-title text-center">Academic Programs</h2>
+        <div class="programs-grid">
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Computer Science</h3>
+            <p>
+              Cutting-edge curriculum covering AI, Software Engineering, and
+              Data Science.
+            </p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Business Admin</h3>
+            <p>
+              Developing future CEOs with leadership skills and strategic
+              thinking.
+            </p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Engineering</h3>
+            <p>
+              Civil, Electrical, and Mechanical engineering programs accredited
+              by PEC.
+            </p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Medicine</h3>
+            <p>
+              World-class medical training and clinical practice opportunities.
+            </p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Law</h3>
+            <p>Comprehensive legal education fostering justice and advocacy.</p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+          <div class="program-card glass">
+            <div class="program-icon"></div>
+            <h3>Architecture</h3>
+            <p>
+              Designing the skylines of tomorrow with creativity and precision.
+            </p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faculty">
+      <div class="container">
+        <h2 class="section-title text-center">Distinguished Faculty</h2>
+        <div class="faculty-grid">
+          <div class="faculty-card glass">
+            <div
+              class="faculty-img"
+              style="
+                background: url(&quot;images/PROFEESOR 1.jpg&quot;) center/cover;
+              "
+            ></div>
+            <h4 class="faculty-name">Dr. Afzal Khan</h4>
+            <span class="faculty-pos">Dean of Sciences</span>
+            <p class="faculty-desc">Ph.D. in Artificial Intelligence</p>
+          </div>
+          <div class="faculty-card glass">
+            <div
+              class="faculty-img"
+              style="
+                background: url(&quot;images/PROFESSOR 2.jpg&quot;) center/cover;
+              "
+            ></div>
+            <h4 class="faculty-name">Prof. Ali Raza</h4>
+            <span class="faculty-pos">Head of Law</span>
+            <p class="faculty-desc">Supreme Court Advocate</p>
+          </div>
+          <div class="faculty-card glass">
+            <div
+              class="faculty-img"
+              style="
+                background: url(&quot;images/PROFESSOR 3.jpg&quot;) center/cover;
+              "
+            ></div>
+
+            <h4 class="faculty-name">Dr. Sarah Ahmed</h4>
+            <span class="faculty-pos">Dept. of Architecture</span>
+            <p class="faculty-desc">Award Winning Urban Planner</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="background: rgba(0, 0, 0, 0.02)">
+      <div class="container">
+        <h2 class="section-title text-center">Contact Admissions</h2>
+        <div class="contact-container" style="margin-top: 40px">
+          <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p>
+              Ready to start your journey? Contact us for admission details.
+            </p>
+            <br />
+            <div class="info-item">
+              <span>📍</span>
+              <div>
+                <strong>Location:</strong><br />Khanpur Road, Mang Haripur,
+                Khyber Pakhtunkhwa
+              </div>
+            </div>
+            <div class="info-item">
+              <span>📧</span>
+              <div><strong>Email:</strong><br />info@paf-iast.edu.pk</div>
+            </div>
+            <div class="info-item">
+              <span>📞</span>
+              <div><strong>Phone:</strong><br />0995-111 723 278</div>
+            </div>
+          </div>
+
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                name="name"
+                placeholder="Enter Full Name"
+                required
+              />
+              <span class="feedback-icon valid">✓</span>
+              <span class="feedback-icon invalid">!</span>
+              <div class="error-msg">Name is required</div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                name="email"
+                placeholder="info@gmail.com"
+                required
+              />
+              <span class="feedback-icon valid">✓</span>
+              <span class="feedback-icon invalid">!</span>
+              <div class="error-msg">Please enter a valid email</div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" class="form-control" name="phone" />
+              <span class="feedback-icon valid">✓</span>
+              <span class="feedback-icon invalid">!</span>
+              <div class="error-msg">Please enter a valid phone number</div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" class="form-control" name="subject">
+                <option value="Admission">Admission Inquiry</option>
+                <option value="Program">Program Details</option>
+                <option value="General">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                class="form-control"
+                rows="4"
+                name="message"
+                placeholder="Message must be between 10 and 500 characters"
+                required
+              ></textarea>
+              <span class="feedback-icon valid">✓</span>
+              <span class="feedback-icon invalid">!</span>
+              <div class="error-msg">
+                Message must be between 10 and 500 characters
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary"
+              style="display: flex; align-items: center"
+            >
+              Send Message
+              <div class="spinner" id="loadingSpinner"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <h2>PAF-IAST University</h2>
+        <div class="socials">
+          <a href="#">Facebook</a> | <a href="#">Twitter</a> |
+          <a href="#">LinkedIn</a> | <a href="#">Instagram</a>
+        </div>
+        <p>&copy; 2018 PAF-IAST University. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <div class="modal-overlay" id="successModal">
+      <div class="modal">
+        <div class="modal-icon" style="color: var(--success)">✓</div>
+        <h3>Message Sent!</h3>
+        <p>
+          Thank you for contacting us. Our admissions team will get back to you
+          shortly.
+        </p>
+        <button
+          class="btn btn-primary"
+          onclick="closeModal('successModal')"
+          style="margin-top: 20px"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="errorModal">
+      <div class="modal">
+        <div class="modal-icon" style="color: var(--error)">✕</div>
+        <h3>Sending Failed</h3>
+        <p>
+          Something went wrong. Please check your connection or try again later.
+        </p>
+        <button
+          class="btn btn-primary"
+          onclick="closeModal('errorModal')"
+          style="margin-top: 20px"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
